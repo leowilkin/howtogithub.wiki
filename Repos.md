@@ -19,5 +19,22 @@
 5. Tick initialise with `README.md` - we'll get onto that later (Markdown)
 6. Click `Create Repository`
 
-## Well done, you've created your first repository!
-### Next, add some code.
+### Well done!
+You've created your first repository! Next, add some code.
+
+## Public vs. Private
+When you create a Repo, you can either set it to be public-facing i.e any member of the public can see it, and all of the code; or private i.e. only you and specifically invited `collaborators` can access it. There are some pros and cons to each of these. Let's outline them here.
+### Public
+|                        Pros                        |                                            Cons                                           |
+|:--------------------------------------------------:|:-----------------------------------------------------------------------------------------:|
+| Great for open-source, or collaborative work       | Everyone can see it, so people might copy your code                                       |
+| You can use GitHub's Pages function with this      | If you have API keys, and you haven't made them `Secrets`, people can copy and abuse them |
+| Anyone can make issues and help you with your code | Personal information might be leaked if you share your code publically                    |
+| It's a great space to store code for portfolios    | Lack of control over who sees what, and who can submit Issues, et. al.                    |
+### Private
+|                           Pros                          |                            Cons                           |
+|:-------------------------------------------------------:|:---------------------------------------------------------:|
+| Enhanced security - only let people in that you want to | Limited visibility and collaboration                      |
+| Controlled collaboration - select groups of people      | Hindered community egnagement                             |
+| Intellectual property protection                        | Reduced code reuse and learning opportunities             |
+| Pre-release and beta testing                            | Reduced visibility for potential employers or contractors |
