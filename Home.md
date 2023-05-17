@@ -5,7 +5,10 @@ _This is maintained by [LKW](https://github.com/leowilkin), if you see any issue
 
 
 ## GitHub 101 Basics
-### Making a repository
+> **Note**
+> If you don't get any of the terms being used in the content of this page, refer to the [Dictionary](https://github.com/leowilkin/howtogithub/wiki/Dictionary)
+
+### [Making a repository](https://github.com/leowilkin/howtogithub/wiki/Repos)
 > Your very first repository. Learn how to create and set up a repository with your laptop, or browser
 ### [Making an issue](https://github.com/leowilkin/howtogithub/wiki/Issues)
 > This is how you can alert repository maintainers to an error, suggest an addition, or ask a question
