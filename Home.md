@@ -18,6 +18,5 @@ _This is maintained by [LKW](https://github.com/leowilkin), if you see any issue
 
 ***
 
-### If you see something that you think should be on here, refer to [Committing and PRs](https://github.com/leowilkin/howtogithub/wiki/PRs), and submit a Pull Request for your new feature.
-> Read more about how to contribute to this repo here.
-***
+### If you see something that you think should be on here, have a look at our formatting and learn some Markdown, and then email us with your suggestion.
+> Read more about how to contribute to this repo [here](https://github.com/leowilkin/howtogithub/wiki/contribute)
