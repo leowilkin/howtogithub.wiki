@@ -1,4 +1,4 @@
-# How to create Issues
+# How To
 ### This is how you inform repository maintainers that something's gone wrong, or you'd like a feature to be added
 ## Steps
 1. Navigate to the repo that you want to create an Issue in
