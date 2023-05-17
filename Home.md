@@ -13,6 +13,8 @@ _This is maintained by [LKW](https://github.com/leowilkin), if you see any issue
 > Also refer to this if you're wondering about whether to make a repo public/private.
 ### [Adding a README.md with PRs](https://github.com/leowilkin/howtogithub/wiki/README)
 > You've got your new repository, next let's add a README and learn about commits and pull requests.
+### [Adding issues](https://github.com/leowilkin/howtogithub/wiki/issues)
+> Seen something wrong with someone else's repository, or want to remind yourself to add a feature? Use Issues
 
 ***
 
