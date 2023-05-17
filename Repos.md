@@ -20,7 +20,9 @@
 6. Click `Create Repository`
 
 ### Well done!
-You've created your first repository! Next, add some code.
+You've created your first repository! Next, add a READMD.md file.
+
+# [-> Next](https://github.com/leowilkin/howtogithub/wiki/README)
 
 ## Public vs. Private
 When you create a Repo, you can either set it to be public-facing i.e any member of the public can see it, and all of the code; or private i.e. only you and specifically invited `collaborators` can access it. There are some pros and cons to each of these. Let's outline them here.
