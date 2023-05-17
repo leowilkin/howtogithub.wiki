@@ -18,5 +18,5 @@ _This is maintained by [LKW](https://github.com/leowilkin), if you see any issue
 
 ***
 
-### If you see something that you think should be on here, have a look at our formatting and learn some Markdown, and then email us with your suggestion.
+### If you see something that you think should be on here, have a look at our formatting and learn some Markdown, and then [check out our Contribution page](https://github.com/leowilkin/howtogithub/wiki/contribute).
 > Read more about how to contribute to this repo [here](https://github.com/leowilkin/howtogithub/wiki/contribute)
