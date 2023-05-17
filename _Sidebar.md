@@ -4,6 +4,8 @@
 
 > [`>` Dictionary](https://github.com/leowilkin/howtogithub/wiki/dictionary)
 
+> [`>` Contribute](https://github.com/leowilkin/howtogithub/wiki/contribute)
+
 
 ***
 
