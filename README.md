@@ -50,4 +50,6 @@ So, what is a README?
 > Here, we're deleting the branch that held our code temporarily, so our repository is cleaner and future branches stem off of your `main` so don't cause major conflicts.
 
 ## All done! You've created your first Pull request (one of many to come!)
+Next, we're going to learn about **Issues** and what they're used for (& how to create them!)
+# [-> Next](https://github.com/leowilkin/howtogithub/wiki/issues)
 
